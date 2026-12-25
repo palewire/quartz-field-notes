@@ -1,0 +1,40 @@
+{
+  "id": "reuters-white",
+  "name": "Reuters White",
+  "description": "Field Notes reading column restyled with a white background and the Reuters palette and Knowledge typeface.",
+  "typography": {
+    "title": "Knowledge",
+    "header": "Knowledge",
+    "body": "Knowledge",
+    "code": "ui-monospace"
+  },
+  "defaultPalette": "reuters",
+  "palettes": {
+    "reuters": {
+      "note": "White paper, TR Orange links, TR Graphite text; dark mode on TR Graphite.",
+      "lightMode": {
+        "light": "#ffffff",
+        "lightgray": "#e3e3e3",
+        "gray": "#666666",
+        "darkgray": "#404040",
+        "dark": "#212223",
+        "secondary": "#d64000",
+        "tertiary": "#a63000",
+        "highlight": "rgba(214, 64, 0, 0.06)",
+        "textHighlight": "#ffd9a666"
+      },
+      "darkMode": {
+        "light": "#212223",
+        "lightgray": "#404040",
+        "gray": "#afafaf",
+        "darkgray": "#e3e3e3",
+        "dark": "#f5f5f5",
+        "secondary": "#f26a2e",
+        "tertiary": "#ff9a66",
+        "highlight": "rgba(242, 106, 46, 0.1)",
+        "textHighlight": "#8a4a1a88"
+      }
+    }
+  },
+  "edition": "fork of oswarren/quartz-field-notes (free edition), restyled for personal use"
+}
